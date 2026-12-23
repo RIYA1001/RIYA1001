@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  I build practical web tools and contribute small fixes to projects I use and admire.
+  Building practical web tools and contributing to the open-source projects I admire.
 </p>
 
 <p align="center">
@@ -73,6 +73,7 @@ A closer look at pull requests I’ve sent to projects beyond my own repositorie
 <!-- external-prs:end -->
 
 <sub>Updated daily from public GitHub data. “Repo language” is GitHub’s primary language for that repository.</sub>
+</details>
 
 ---
 
@@ -82,7 +83,7 @@ A closer look at pull requests I’ve sent to projects beyond my own repositorie
 
 ## Say hello
 
-I’m glad to compare notes, collaborate, or hear what you’re building.
+I’d love to connect—whether it’s to trade ideas, team up on a project, or hear what you’re building.
 
 <p align="center">
   <a href="https://linkedin.com/in/riya-anil-kushwaha">
