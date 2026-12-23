@@ -55,9 +55,9 @@ ranked = sorted(owners.items(), key=lambda group: (
 ), reverse=True)
 
 lines = []
-for owner, entries in ranked[:6]:
+for owner, entries in ranked[:8]:
     lines.append(f"**[{owner}](https://github.com/{owner})**")
-    entries.sort(key=lambda item: (-stars[f"{owner}/{item[0]}"], item[1]["created_at"]), reverse=False)
+    entries.sort(key=lambda item: item[1]["created_at"], reverse=True)
     for repo, pr in entries:
         status = "open" if pr["state"] == "open" else "merged"
         title = pr["title"].replace("[", "\[").replace("]", "\]")
