@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  Building useful things for the web, one feature at a time.
+  I build practical web tools and contribute small fixes to projects I use and admire.
 </p>
 
 <p align="center">
@@ -26,81 +26,37 @@
 <!--                   CURRENT FOCUS                    -->
 <!-- ================================================== -->
 
-## 🚀 Currently Working On
+## What I’m working on
 
-- ⚡ Building with TypeScript, React, SvelteKit, and Node.js.
-- 🤖 Working with AI-powered applications and API integrations.
-- 🧠 Growing my understanding of system design and software architecture.
-- 📚 Getting better at writing clean, maintainable code.
+- Building with TypeScript, React, SvelteKit, and Node.js.
+- Contributing fixes to open source developer tools and apps.
 
 ---
 
-<!-- ================================================== -->
-<!--                    GITHUB STATS                    -->
-<!-- ================================================== -->
 
-<!-- ## 📊 GitHub Activity
+<details>
+<summary><strong>🌊 External contributions</strong> — practical fixes across open source</summary>
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=riya1001&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true"
-    height="165"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=riya1001&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-streak-stats.herokuapp.com/?user=riya1001&theme=tokyonight&hide_border=true"
-  />
-</p>
-
----
--->
-
----
-
-## 🌊 Elsewhere in open source
-
-Small fixes, real users, good crews. My external pull requests, grouped by project owner:
+A closer look at pull requests I’ve sent to projects beyond my own repositories. Open PRs are still in review; merged PRs have landed.
 
 <!-- external-prs:start -->
-**[microsoft](https://github.com/microsoft)**
-- vscode: [Accept copied Agents window links in send_remote_message](https://github.com/microsoft/vscode/pull/353382) · open
-- vscode: [Flag outdated agent feedback and skip deleted files on submit](https://github.com/microsoft/vscode/pull/353381) · open
-- vscode: [Support download proxies for dedicated SSH agent hosts](https://github.com/microsoft/vscode/pull/353380) · open
-
-**[nodejs](https://github.com/nodejs)**
-- node: [buffer: prevent truncation of large copy offsets](https://github.com/nodejs/node/pull/68461) · open
-
-**[sveltejs](https://github.com/sveltejs)**
-- language-tools: [fix(svelte2tsx): preserve script-like strings in raw HTML expressions](https://github.com/sveltejs/language-tools/pull/3264) · open
-- svelte: [fix: preserve sibling nodes when a hydration end marker is missing](https://github.com/sveltejs/svelte/pull/19600) · open
-- language-tools: [fix(svelte2tsx): handle typed each blocks with an index](https://github.com/sveltejs/language-tools/pull/3256) · merged
-
-**[openai](https://github.com/openai)**
-- openai-cookbook: [Fix Weaviate client version constraints in notebooks](https://github.com/openai/openai-cookbook/pull/3570) · open
-
-**[github](https://github.com/github)**
-- awesome-copilot: [docs: remove temporary codebase scan after validation](https://github.com/github/awesome-copilot/pull/7416) · merged
-- awesome-copilot: [Keep codebase scan outside deliverable directory](https://github.com/github/awesome-copilot/pull/7401) · merged
-
-**[actualbudget](https://github.com/actualbudget)**
-- actual: [Sort upcoming transactions by date in oldest-first view](https://github.com/actualbudget/actual/pull/9892) · merged
-
-**[Kilo-Org](https://github.com/Kilo-Org)**
-- kilocode: [fix(kilo-ui): follow subagent tools and hide duplicate result](https://github.com/Kilo-Org/kilocode/pull/17345) · open
-
-**[google](https://github.com/google)**
-- adk-go: [fix(adkrest): expose public event metadata](https://github.com/google/adk-go/pull/3085) · merged
-
-[Full PR log](https://github.com/pulls?q=is%3Apr+author%3ARIYA1001+-user%3ARIYA1001)
+| Organization | Repo name | PR link | PR status | Repo language |
+| :-- | :-- | :-- | :-- | :-- |
+| — | — | Updating… | — | — |
 <!-- external-prs:end -->
 
-<sub>Refreshed daily. Open means in review; merged means shipped.</sub>
+<sub>Updated daily from public GitHub data. “Repo language” is GitHub’s primary language for that repository.</sub>
+
+</details>
+
+<details>
+<summary><strong>🧭 Languages</strong> — a snapshot of my public repositories</summary>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RIYA1001&layout=compact&hide_border=true&langs_count=6" alt="Most used languages across Riya's public GitHub repositories" />
+
+<sub>Based on public repository code size, not a measure of contributions or proficiency.</sub>
+
+</details>
 
 ---
 
@@ -108,9 +64,9 @@ Small fixes, real users, good crews. My external pull requests, grouped by proje
 <!--                      CONNECT                       -->
 <!-- ================================================== -->
 
-## 🤝 Let's Connect!
+## Say hello
 
-Always happy to connect with fellow developers, exchange ideas, and build interesting things together.
+I’m glad to compare notes, collaborate, or hear what you’re building.
 
 <p align="center">
   <a href="https://linkedin.com/in/riya-anil-kushwaha">
