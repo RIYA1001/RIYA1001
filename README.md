@@ -61,39 +61,6 @@
 ---
 -->
 
-<!-- ================================================== -->
-<!--                      CONNECT                       -->
-<!-- ================================================== -->
-
-## 🤝 Let's Connect!
-
-Always happy to connect with fellow developers, exchange ideas, and build interesting things together.
-
-<p align="center">
-  <a href="https://linkedin.com/in/riya-anil-kushwaha">
-    <img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:riyakushwaha253@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <i>Thanks for stopping by! ✨</i>
-</p>
-
-<!-- ================================================== -->
-<!--                      FOOTER                        -->
-<!-- ================================================== -->
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0891B2,50:6D28D9,100:312E81"
-    width="100%"
-  />
-</p>
-
-
 ---
 
 ## 🌊 Elsewhere in open source
@@ -128,3 +95,37 @@ Small fixes, real users, good crews. My external pull requests, grouped by proje
 <!-- external-prs:end -->
 
 <sub>Refreshed daily. Open means in review; merged means shipped.</sub>
+
+---
+
+<!-- ================================================== -->
+<!--                      CONNECT                       -->
+<!-- ================================================== -->
+
+## 🤝 Let's Connect!
+
+Always happy to connect with fellow developers, exchange ideas, and build interesting things together.
+
+<p align="center">
+  <a href="https://linkedin.com/in/riya-anil-kushwaha">
+    <img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:riyakushwaha253@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-SAY_HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <i>Thanks for stopping by! ✨</i>
+</p>
+
+<!-- ================================================== -->
+<!--                      FOOTER                        -->
+<!-- ================================================== -->
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=110&color=0:0891B2,50:6D28D9,100:312E81"
+    width="100%"
+  />
+</p>
