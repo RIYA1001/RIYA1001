@@ -28,8 +28,10 @@
 
 ## What I’m working on
 
-- Building with TypeScript, React, SvelteKit, and Node.js.
-- Contributing fixes to open source developer tools and apps.
+- ⚡ Building with TypeScript and Node.js.
+- 🤖 Working with AI-powered applications.
+- 🧠 Growing my understanding of system design and software architecture.
+- 📚 Getting better at writing clean, maintainable code.
 
 ---
 
@@ -68,21 +70,9 @@ A closer look at pull requests I’ve sent to projects beyond my own repositorie
 | SpandanM110 | De-SchoolMate | [#93](https://github.com/SpandanM110/De-SchoolMate/pull/93) | Merged | HTML |
 | SpandanM110 | De-SchoolMate | [#83](https://github.com/SpandanM110/De-SchoolMate/pull/83) | Merged | HTML |
 
-[View all PRs on GitHub](https://github.com/pulls?q=is%3Apr+author%3ARIYA1001+-user%3ARIYA1001)
 <!-- external-prs:end -->
 
 <sub>Updated daily from public GitHub data. “Repo language” is GitHub’s primary language for that repository.</sub>
-
-</details>
-
-<details>
-<summary><strong>🧭 Languages</strong> — a snapshot of my public repositories</summary>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RIYA1001&layout=compact&hide_border=true&langs_count=6" alt="Most used languages across Riya's public GitHub repositories" />
-
-<sub>Based on public repository code size, not a measure of contributions or proficiency.</sub>
-
-</details>
 
 ---
 
