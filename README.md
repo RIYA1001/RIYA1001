@@ -101,7 +101,30 @@ Always happy to connect with fellow developers, exchange ideas, and build intere
 Small fixes, real users, good crews. My external pull requests, grouped by project owner:
 
 <!-- external-prs:start -->
-The logbook is updating…
+**[microsoft](https://github.com/microsoft)**
+- vscode: [Support download proxies for dedicated SSH agent hosts](https://github.com/microsoft/vscode/pull/353380) · open
+- vscode: [Flag outdated agent feedback and skip deleted files on submit](https://github.com/microsoft/vscode/pull/353381) · open
+- vscode: [Accept copied Agents window links in send_remote_message](https://github.com/microsoft/vscode/pull/353382) · open
+
+**[nodejs](https://github.com/nodejs)**
+- node: [buffer: prevent truncation of large copy offsets](https://github.com/nodejs/node/pull/68461) · open
+
+**[sveltejs](https://github.com/sveltejs)**
+- svelte: [fix: preserve sibling nodes when a hydration end marker is missing](https://github.com/sveltejs/svelte/pull/19600) · open
+- language-tools: [fix(svelte2tsx): handle typed each blocks with an index](https://github.com/sveltejs/language-tools/pull/3256) · merged
+- language-tools: [fix(svelte2tsx): preserve script-like strings in raw HTML expressions](https://github.com/sveltejs/language-tools/pull/3264) · open
+
+**[openai](https://github.com/openai)**
+- openai-cookbook: [Fix Weaviate client version constraints in notebooks](https://github.com/openai/openai-cookbook/pull/3570) · open
+
+**[github](https://github.com/github)**
+- awesome-copilot: [Keep codebase scan outside deliverable directory](https://github.com/github/awesome-copilot/pull/7401) · merged
+- awesome-copilot: [docs: remove temporary codebase scan after validation](https://github.com/github/awesome-copilot/pull/7416) · merged
+
+**[actualbudget](https://github.com/actualbudget)**
+- actual: [Sort upcoming transactions by date in oldest-first view](https://github.com/actualbudget/actual/pull/9892) · merged
+
+[Full PR log](https://github.com/pulls?q=is%3Apr+author%3ARIYA1001+-user%3ARIYA1001)
 <!-- external-prs:end -->
 
 <sub>Refreshed daily. Open means in review; merged means shipped.</sub>
