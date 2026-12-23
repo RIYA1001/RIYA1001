@@ -42,31 +42,36 @@ for pr in prs:
         continue
     owners[owner].append((repo, pr))
 
-stars = {}
+repo_meta = {}
 for entries in owners.values():
     for repo, pr in entries:
         full_name = "/".join(pr["html_url"].split("/")[3:5])
-        if full_name not in stars:
-            stars[full_name] = github(f"/repos/{full_name}")["stargazers_count"]
+        if full_name not in repo_meta:
+            repo_meta[full_name] = github(f"/repos/{full_name}")
 
 ranked = sorted(owners.items(), key=lambda group: (
-    max(stars[f"{group[0]}/{repo}"] for repo, _ in group[1]),
+    max(repo_meta[f"{group[0]}/{repo}"]["stargazers_count"] for repo, _ in group[1]),
     max(pr["created_at"] for _, pr in group[1]),
 ), reverse=True)
 
-lines = []
-for owner, entries in ranked[:8]:
-    lines.append(f"**[{owner}](https://github.com/{owner})**")
+lines = [
+    "| Organization | Repo name | PR link | PR status | Repo language |",
+    "| :-- | :-- | :-- | :-- | :-- |",
+]
+for owner, entries in ranked:
     entries.sort(key=lambda item: item[1]["created_at"], reverse=True)
     for repo, pr in entries:
-        status = "open" if pr["state"] == "open" else "merged"
-        title = pr["title"].replace("[", "\[").replace("]", "\]")
-        lines.append(f"- {repo}: [{title}]({pr['html_url']}) · {status}")
-    lines.append("")
+        full_name = f"{owner}/{repo}"
+        language = repo_meta[full_name].get("language") or "—"
+        status = "Open" if pr["state"] == "open" else "Merged"
+        number = pr["number"]
+        lines.append(
+            f"| {owner} | {repo} | [#{number}]({pr['html_url']}) | {status} | {language} |"
+        )
 
-if not lines:
-    lines.append("No public upstream PRs found yet.")
-lines.append(f"[Full PR log](https://github.com/pulls?q=is%3Apr+author%3A{USER}+-user%3A{USER})")
+if len(lines) == 2:
+    lines.append("| — | — | No public upstream PRs yet | — | — |")
+lines.extend(["", f"[View all PRs on GitHub](https://github.com/pulls?q=is%3Apr+author%3A{USER}+-user%3A{USER})"])
 block = "\n".join(lines).rstrip()
 readme = Path("README.md")
 original = readme.read_text(encoding="utf-8")
