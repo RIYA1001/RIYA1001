@@ -92,3 +92,16 @@ Always happy to connect with fellow developers, exchange ideas, and build intere
     width="100%"
   />
 </p>
+
+
+---
+
+## 🌊 Elsewhere in open source
+
+Small fixes, real users, good crews. My external pull requests, grouped by project owner:
+
+<!-- external-prs:start -->
+The logbook is updating…
+<!-- external-prs:end -->
+
+<sub>Refreshed daily. Open means in review; merged means shipped.</sub>
