@@ -85,7 +85,8 @@ for owner in ranked_owners:
                 status_lines.append(f'<strong>{label} PRs</strong> &nbsp; {links}')
         lines.append("<p>" + "<br>".join(status_lines) + "</p>")
         lines.append("</blockquote>")
-    lines.append("<hr>")
+    if owner != ranked_owners[-1]:
+        lines.append("<hr>")
 
 if not lines:
     lines.append("No public external PRs yet.")
