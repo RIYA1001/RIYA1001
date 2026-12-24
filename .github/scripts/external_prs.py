@@ -1,4 +1,5 @@
-"""Refresh the marked README block with public upstream pull requests."""
+"""Refresh the profile's external contributions from public GitHub PRs."""
+import html
 import json
 import os
 from collections import defaultdict
@@ -24,6 +25,19 @@ def github(path):
         return json.load(response)
 
 
+def safe(value):
+    return html.escape(str(value or "").replace("\n", " ").strip(), quote=True)
+
+
+def short_description(value):
+    value = " ".join(str(value or "Open-source project").split())
+    return safe(value[:97] + "…" if len(value) > 100 else value)
+
+
+def stars(count):
+    return f"{count / 1000:.1f}k" if count >= 1000 else str(count)
+
+
 prs = []
 for page in range(1, 11):
     query = quote(f"is:pr author:{USER} sort:created-desc")
@@ -32,47 +46,48 @@ for page in range(1, 11):
     if len(result["items"]) < 100:
         break
 
-owners = defaultdict(list)
+owners = defaultdict(lambda: defaultdict(list))
 for pr in prs:
-    parts = pr["html_url"].split("/")
-    owner, repo = parts[3:5]
+    owner, repo = pr["html_url"].split("/")[3:5]
     if owner.casefold() == USER.casefold():
         continue
     if pr["state"] != "open" and not pr.get("pull_request", {}).get("merged_at"):
         continue
-    owners[owner].append((repo, pr))
+    owners[owner][repo].append(pr)
 
 repo_meta = {}
-for entries in owners.values():
-    for repo, pr in entries:
-        full_name = "/".join(pr["html_url"].split("/")[3:5])
-        if full_name not in repo_meta:
-            repo_meta[full_name] = github(f"/repos/{full_name}")
+for owner, repos in owners.items():
+    for repo in repos:
+        repo_meta[f"{owner}/{repo}"] = github(f"/repos/{owner}/{repo}")
 
-ranked = sorted(owners.items(), key=lambda group: (
-    max(repo_meta[f"{group[0]}/{repo}"]["stargazers_count"] for repo, _ in group[1]),
-    max(pr["created_at"] for _, pr in group[1]),
+ranked_owners = sorted(owners, key=lambda owner: (
+    max(repo_meta[f"{owner}/{repo}"]["stargazers_count"] for repo in owners[owner]),
+    max(pr["created_at"] for entries in owners[owner].values() for pr in entries),
 ), reverse=True)
 
-lines = [
-    "| Organization | Repo name | PR link | PR status | Repo language |",
-    "| :-- | :-- | :-- | :-- | :-- |",
-]
-for owner, entries in ranked:
-    entries.sort(key=lambda item: item[1]["created_at"], reverse=True)
-    for repo, pr in entries:
-        full_name = f"{owner}/{repo}"
-        language = repo_meta[full_name].get("language") or "—"
-        status = "Open" if pr["state"] == "open" else "Merged"
-        number = pr["number"]
-        lines.append(
-            f"| {owner} | {repo} | [#{number}]({pr['html_url']}) | {status} | {language} |"
-        )
+lines = []
+for owner in ranked_owners:
+    avatar = f"https://github.com/{quote(owner, safe='')}.png?size=48"
+    lines.append(f'<p><img src="{avatar}" width="22" height="22" align="absmiddle" alt="{safe(owner)} logo">&ensp;<strong>{safe(owner)}</strong><br>')
+    repos = sorted(owners[owner], key=lambda repo: repo_meta[f"{owner}/{repo}"]["stargazers_count"], reverse=True)
+    for repo in repos:
+        meta = repo_meta[f"{owner}/{repo}"]
+        entries = sorted(owners[owner][repo], key=lambda pr: pr["created_at"], reverse=True)
+        open_prs = [pr for pr in entries if pr["state"] == "open"]
+        merged_prs = [pr for pr in entries if pr["state"] != "open"]
+        repo_url = f"https://github.com/{quote(owner, safe='')}/{quote(repo, safe='')}"
+        lines.append(f'&emsp;<a href="{repo_url}"><strong>{safe(repo)}</strong></a> <sub>· {stars(meta["stargazers_count"])} stars</sub><br>')
+        lines.append(f'&emsp;<sub>{short_description(meta.get("description"))}</sub><br>')
+        for label, group in (("Open", open_prs), ("Merged", merged_prs)):
+            if group:
+                links = " · ".join(f'<a href="{safe(pr["html_url"])}">#{pr["number"]}</a>' for pr in group)
+                lines.append(f'&emsp;<sub>{label}: {links}</sub><br>')
+        lines.append("<br>")
+    lines.append("</p>")
 
-if len(lines) == 2:
-    lines.append("| — | — | No public upstream PRs yet | — | — |")
-lines.extend(["", f"[View all PRs on GitHub](https://github.com/pulls?q=is%3Apr+author%3A{USER}+-user%3A{USER})"])
-block = "\n".join(lines).rstrip()
+if not lines:
+    lines.append("No public external PRs yet.")
+block = "\n".join(lines)
 readme = Path("README.md")
 original = readme.read_text(encoding="utf-8")
 if original.count(START) != 1 or original.count(END) != 1:
