@@ -119,7 +119,7 @@
 
 ---
 
-<p align="center"><em>Keep learning. Keep building. Leave the code a little better.</em></p>
+<p align="center"><em>Curious by nature. Building with purpose. Turning ideas into impact.</em></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=95&color=0:66111F,50:A71F30,100:D9D6D3" width="100%" alt="Crimson and silver wave" />
