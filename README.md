@@ -113,7 +113,6 @@
 <p><em>Open-source project</em></p>
 <p><strong>Merged PRs</strong> &nbsp; <a href="https://github.com/SpandanM110/De-SchoolMate/pull/95">#95</a> &nbsp;·&nbsp; <a href="https://github.com/SpandanM110/De-SchoolMate/pull/93">#93</a> &nbsp;·&nbsp; <a href="https://github.com/SpandanM110/De-SchoolMate/pull/83">#83</a></p>
 </blockquote>
-<hr>
 <!-- external-prs:end -->
 
 </details>
