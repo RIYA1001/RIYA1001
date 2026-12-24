@@ -31,7 +31,7 @@ def safe(value):
 
 def short_description(value):
     value = " ".join(str(value or "Open-source project").split())
-    return safe(value[:97] + "…" if len(value) > 100 else value)
+    return safe(value[:117] + "…" if len(value) > 120 else value)
 
 
 def stars(count):
@@ -68,22 +68,24 @@ ranked_owners = sorted(owners, key=lambda owner: (
 lines = []
 for owner in ranked_owners:
     avatar = f"https://github.com/{quote(owner, safe='')}.png?size=48"
-    lines.append(f'<p><img src="{avatar}" width="22" height="22" align="absmiddle" alt="{safe(owner)} logo">&ensp;<strong>{safe(owner)}</strong><br>')
+    lines.append(f'<h4><img src="{avatar}" width="24" height="24" align="absmiddle" alt="">&ensp;{safe(owner)}</h4>')
     repos = sorted(owners[owner], key=lambda repo: repo_meta[f"{owner}/{repo}"]["stargazers_count"], reverse=True)
     for repo in repos:
         meta = repo_meta[f"{owner}/{repo}"]
         entries = sorted(owners[owner][repo], key=lambda pr: pr["created_at"], reverse=True)
-        open_prs = [pr for pr in entries if pr["state"] == "open"]
-        merged_prs = [pr for pr in entries if pr["state"] != "open"]
         repo_url = f"https://github.com/{quote(owner, safe='')}/{quote(repo, safe='')}"
-        lines.append(f'&emsp;<a href="{repo_url}"><strong>{safe(repo)}</strong></a> <sub>· {stars(meta["stargazers_count"])} stars</sub><br>')
-        lines.append(f'&emsp;<sub>{short_description(meta.get("description"))}</sub><br>')
-        for label, group in (("Open", open_prs), ("Merged", merged_prs)):
+        lines.append("<blockquote>")
+        lines.append(f'<p><strong><a href="{repo_url}">{safe(repo)}</a></strong> · {stars(meta["stargazers_count"])} stars</p>')
+        lines.append(f'<p><em>{short_description(meta.get("description"))}</em></p>')
+        status_lines = []
+        for label, group in (("Open", [pr for pr in entries if pr["state"] == "open"]),
+                             ("Merged", [pr for pr in entries if pr["state"] != "open"])):
             if group:
-                links = " · ".join(f'<a href="{safe(pr["html_url"])}">#{pr["number"]}</a>' for pr in group)
-                lines.append(f'&emsp;<sub>{label}: {links}</sub><br>')
-        lines.append("<br>")
-    lines.append("</p>")
+                links = " &nbsp;·&nbsp; ".join(f'<a href="{safe(pr["html_url"])}">#{pr["number"]}</a>' for pr in group)
+                status_lines.append(f'<strong>{label} PRs</strong> &nbsp; {links}')
+        lines.append("<p>" + "<br>".join(status_lines) + "</p>")
+        lines.append("</blockquote>")
+    lines.append("<hr>")
 
 if not lines:
     lines.append("No public external PRs yet.")
