@@ -22,14 +22,14 @@
 <!-- external-prs:start -->
 <h4><img src="https://github.com/microsoft.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;microsoft</h4>
 <blockquote>
-<p><strong><a href="https://github.com/microsoft/vscode">vscode</a></strong> · 194.6k stars</p>
+<p><strong><a href="https://github.com/microsoft/vscode">vscode</a></strong> · 194.7k stars</p>
 <p><em>Visual Studio Code</em></p>
 <p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/microsoft/vscode/pull/353382">#353382</a> &nbsp;·&nbsp; <a href="https://github.com/microsoft/vscode/pull/353381">#353381</a> &nbsp;·&nbsp; <a href="https://github.com/microsoft/vscode/pull/353380">#353380</a></p>
 </blockquote>
 <hr>
 <h4><img src="https://github.com/sveltejs.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;sveltejs</h4>
 <blockquote>
-<p><strong><a href="https://github.com/sveltejs/svelte">svelte</a></strong> · 90.3k stars</p>
+<p><strong><a href="https://github.com/sveltejs/svelte">svelte</a></strong> · 90.4k stars</p>
 <p><em>web development for the rest of us</em></p>
 <p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/sveltejs/svelte/pull/19600">#19600</a></p>
 </blockquote>
@@ -41,7 +41,7 @@
 <hr>
 <h4><img src="https://github.com/alibaba.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;alibaba</h4>
 <blockquote>
-<p><strong><a href="https://github.com/alibaba/open-code-review">open-code-review</a></strong> · 60.7k stars</p>
+<p><strong><a href="https://github.com/alibaba/open-code-review">open-code-review</a></strong> · 61.1k stars</p>
 <p><em>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipeli…</em></p>
 <p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/alibaba/open-code-review/pull/2430">#2430</a></p>
 </blockquote>
@@ -62,7 +62,7 @@
 <hr>
 <h4><img src="https://github.com/NVIDIA.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;NVIDIA</h4>
 <blockquote>
-<p><strong><a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a></strong> · 30.5k stars</p>
+<p><strong><a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a></strong> · 30.6k stars</p>
 <p><em>Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, d…</em></p>
 <p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/NVIDIA/SkillSpector/pull/1531">#1531</a></p>
 </blockquote>
