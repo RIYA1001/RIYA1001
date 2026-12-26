@@ -41,9 +41,9 @@
 <hr>
 <h4><img src="https://github.com/alibaba.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;alibaba</h4>
 <blockquote>
-<p><strong><a href="https://github.com/alibaba/open-code-review">open-code-review</a></strong> · 61.1k stars</p>
+<p><strong><a href="https://github.com/alibaba/open-code-review">open-code-review</a></strong> · 61.4k stars</p>
 <p><em>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipeli…</em></p>
-<p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/alibaba/open-code-review/pull/2430">#2430</a></p>
+<p><strong>Merged PRs</strong> &nbsp; <a href="https://github.com/alibaba/open-code-review/pull/2430">#2430</a></p>
 </blockquote>
 <hr>
 <h4><img src="https://github.com/github.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;github</h4>
@@ -55,14 +55,14 @@
 <hr>
 <h4><img src="https://github.com/actualbudget.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;actualbudget</h4>
 <blockquote>
-<p><strong><a href="https://github.com/actualbudget/actual">actual</a></strong> · 31.0k stars</p>
+<p><strong><a href="https://github.com/actualbudget/actual">actual</a></strong> · 31.1k stars</p>
 <p><em>A local-first personal finance app</em></p>
 <p><strong>Merged PRs</strong> &nbsp; <a href="https://github.com/actualbudget/actual/pull/9892">#9892</a></p>
 </blockquote>
 <hr>
 <h4><img src="https://github.com/NVIDIA.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;NVIDIA</h4>
 <blockquote>
-<p><strong><a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a></strong> · 30.6k stars</p>
+<p><strong><a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a></strong> · 30.7k stars</p>
 <p><em>Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, d…</em></p>
 <p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/NVIDIA/SkillSpector/pull/1531">#1531</a></p>
 </blockquote>
