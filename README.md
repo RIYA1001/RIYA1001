@@ -39,9 +39,16 @@
 <p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/sveltejs/language-tools/pull/3264">#3264</a><br><strong>Merged PRs</strong> &nbsp; <a href="https://github.com/sveltejs/language-tools/pull/3256">#3256</a></p>
 </blockquote>
 <hr>
+<h4><img src="https://github.com/tensorflow.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;tensorflow</h4>
+<blockquote>
+<p><strong><a href="https://github.com/tensorflow/models">models</a></strong> · 77.6k stars</p>
+<p><em>Models and examples built with TensorFlow</em></p>
+<p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/tensorflow/models/pull/13670">#13670</a></p>
+</blockquote>
+<hr>
 <h4><img src="https://github.com/alibaba.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;alibaba</h4>
 <blockquote>
-<p><strong><a href="https://github.com/alibaba/open-code-review">open-code-review</a></strong> · 61.4k stars</p>
+<p><strong><a href="https://github.com/alibaba/open-code-review">open-code-review</a></strong> · 61.5k stars</p>
 <p><em>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipeli…</em></p>
 <p><strong>Merged PRs</strong> &nbsp; <a href="https://github.com/alibaba/open-code-review/pull/2430">#2430</a></p>
 </blockquote>
@@ -72,6 +79,13 @@
 <p><strong><a href="https://github.com/Kilo-Org/kilocode">kilocode</a></strong> · 28.4k stars</p>
 <p><em>Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open sourc…</em></p>
 <p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/Kilo-Org/kilocode/pull/17345">#17345</a></p>
+</blockquote>
+<hr>
+<h4><img src="https://github.com/meta.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;meta</h4>
+<blockquote>
+<p><strong><a href="https://github.com/meta/lexical">lexical</a></strong> · 24.1k stars</p>
+<p><em>Lexical is an extensible text editor framework that provides excellent reliability, accessibility and performance.</em></p>
+<p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/meta/lexical/pull/10222">#10222</a></p>
 </blockquote>
 <hr>
 <h4><img src="https://github.com/google.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;google</h4>
