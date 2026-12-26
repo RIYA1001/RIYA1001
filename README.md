@@ -27,6 +27,20 @@
 <p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/microsoft/vscode/pull/353382">#353382</a> &nbsp;·&nbsp; <a href="https://github.com/microsoft/vscode/pull/353381">#353381</a> &nbsp;·&nbsp; <a href="https://github.com/microsoft/vscode/pull/353380">#353380</a></p>
 </blockquote>
 <hr>
+<h4><img src="https://github.com/ollama.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;ollama</h4>
+<blockquote>
+<p><strong><a href="https://github.com/ollama/ollama">ollama</a></strong> · 191.5k stars</p>
+<p><em>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</em></p>
+<p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/ollama/ollama/pull/20935">#20935</a></p>
+</blockquote>
+<hr>
+<h4><img src="https://github.com/pytorch.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;pytorch</h4>
+<blockquote>
+<p><strong><a href="https://github.com/pytorch/pytorch">pytorch</a></strong> · 106.4k stars</p>
+<p><em>Tensors and Dynamic neural networks in Python with strong GPU acceleration</em></p>
+<p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/pytorch/pytorch/pull/211207">#211207</a></p>
+</blockquote>
+<hr>
 <h4><img src="https://github.com/sveltejs.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;sveltejs</h4>
 <blockquote>
 <p><strong><a href="https://github.com/sveltejs/svelte">svelte</a></strong> · 90.4k stars</p>
@@ -48,7 +62,7 @@
 <hr>
 <h4><img src="https://github.com/alibaba.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;alibaba</h4>
 <blockquote>
-<p><strong><a href="https://github.com/alibaba/open-code-review">open-code-review</a></strong> · 61.5k stars</p>
+<p><strong><a href="https://github.com/alibaba/open-code-review">open-code-review</a></strong> · 61.7k stars</p>
 <p><em>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipeli…</em></p>
 <p><strong>Merged PRs</strong> &nbsp; <a href="https://github.com/alibaba/open-code-review/pull/2430">#2430</a></p>
 </blockquote>
