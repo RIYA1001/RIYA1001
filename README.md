@@ -55,7 +55,7 @@
 <hr>
 <h4><img src="https://github.com/github.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;github</h4>
 <blockquote>
-<p><strong><a href="https://github.com/github/awesome-copilot">awesome-copilot</a></strong> · 42.4k stars</p>
+<p><strong><a href="https://github.com/github/awesome-copilot">awesome-copilot</a></strong> · 42.5k stars</p>
 <p><em>Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.</em></p>
 <p><strong>Merged PRs</strong> &nbsp; <a href="https://github.com/github/awesome-copilot/pull/7416">#7416</a> &nbsp;·&nbsp; <a href="https://github.com/github/awesome-copilot/pull/7401">#7401</a></p>
 </blockquote>
