@@ -20,6 +20,13 @@
 <p><em>Small, focused changes in projects beyond my own repositories. Open and merged PR links update daily.</em></p>
 
 <!-- external-prs:start -->
+<h4><img src="https://github.com/react.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;react</h4>
+<blockquote>
+<p><strong><a href="https://github.com/react/react">react</a></strong> · 251.7k stars</p>
+<p><em>The library for web and native user interfaces.</em></p>
+<p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/react/react/pull/38985">#38985</a></p>
+</blockquote>
+<hr>
 <h4><img src="https://github.com/microsoft.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;microsoft</h4>
 <blockquote>
 <p><strong><a href="https://github.com/microsoft/vscode">vscode</a></strong> · 194.8k stars</p>
@@ -55,7 +62,7 @@
 <hr>
 <h4><img src="https://github.com/bytedance.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;bytedance</h4>
 <blockquote>
-<p><strong><a href="https://github.com/bytedance/deer-flow">deer-flow</a></strong> · 87.0k stars</p>
+<p><strong><a href="https://github.com/bytedance/deer-flow">deer-flow</a></strong> · 87.1k stars</p>
 <p><em>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memor…</em></p>
 <p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/bytedance/deer-flow/pull/9979">#9979</a></p>
 </blockquote>
@@ -90,7 +97,7 @@
 <hr>
 <h4><img src="https://github.com/NVIDIA.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;NVIDIA</h4>
 <blockquote>
-<p><strong><a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a></strong> · 30.9k stars</p>
+<p><strong><a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a></strong> · 31.0k stars</p>
 <p><em>Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, d…</em></p>
 <p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/NVIDIA/SkillSpector/pull/1531">#1531</a></p>
 </blockquote>
