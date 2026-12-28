@@ -29,7 +29,7 @@
 <hr>
 <h4><img src="https://github.com/ollama.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;ollama</h4>
 <blockquote>
-<p><strong><a href="https://github.com/ollama/ollama">ollama</a></strong> · 191.6k stars</p>
+<p><strong><a href="https://github.com/ollama/ollama">ollama</a></strong> · 191.7k stars</p>
 <p><em>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</em></p>
 <p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/ollama/ollama/pull/20935">#20935</a></p>
 </blockquote>
@@ -53,6 +53,13 @@
 <p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/sveltejs/language-tools/pull/3264">#3264</a><br><strong>Merged PRs</strong> &nbsp; <a href="https://github.com/sveltejs/language-tools/pull/3256">#3256</a></p>
 </blockquote>
 <hr>
+<h4><img src="https://github.com/bytedance.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;bytedance</h4>
+<blockquote>
+<p><strong><a href="https://github.com/bytedance/deer-flow">deer-flow</a></strong> · 87.0k stars</p>
+<p><em>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memor…</em></p>
+<p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/bytedance/deer-flow/pull/9979">#9979</a></p>
+</blockquote>
+<hr>
 <h4><img src="https://github.com/tensorflow.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;tensorflow</h4>
 <blockquote>
 <p><strong><a href="https://github.com/tensorflow/models">models</a></strong> · 77.6k stars</p>
@@ -62,7 +69,7 @@
 <hr>
 <h4><img src="https://github.com/alibaba.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;alibaba</h4>
 <blockquote>
-<p><strong><a href="https://github.com/alibaba/open-code-review">open-code-review</a></strong> · 62.1k stars</p>
+<p><strong><a href="https://github.com/alibaba/open-code-review">open-code-review</a></strong> · 62.2k stars</p>
 <p><em>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipeli…</em></p>
 <p><strong>Merged PRs</strong> &nbsp; <a href="https://github.com/alibaba/open-code-review/pull/2430">#2430</a></p>
 </blockquote>
@@ -83,7 +90,7 @@
 <hr>
 <h4><img src="https://github.com/NVIDIA.png?size=48" width="24" height="24" align="absmiddle" alt="">&ensp;NVIDIA</h4>
 <blockquote>
-<p><strong><a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a></strong> · 30.8k stars</p>
+<p><strong><a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a></strong> · 30.9k stars</p>
 <p><em>Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, d…</em></p>
 <p><strong>Open PRs</strong> &nbsp; <a href="https://github.com/NVIDIA/SkillSpector/pull/1531">#1531</a></p>
 </blockquote>
