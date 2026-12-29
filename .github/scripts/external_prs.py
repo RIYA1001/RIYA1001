@@ -61,6 +61,7 @@ for owner, repos in owners.items():
         repo_meta[f"{owner}/{repo}"] = github(f"/repos/{owner}/{repo}")
 
 ranked_owners = sorted(owners, key=lambda owner: (
+    any(pr.get("pull_request", {}).get("merged_at") for entries in owners[owner].values() for pr in entries),
     max(repo_meta[f"{owner}/{repo}"]["stargazers_count"] for repo in owners[owner]),
     max(pr["created_at"] for entries in owners[owner].values() for pr in entries),
 ), reverse=True)
@@ -69,7 +70,10 @@ lines = []
 for owner in ranked_owners:
     avatar = f"https://github.com/{quote(owner, safe='')}.png?size=48"
     lines.append(f'<h4><img src="{avatar}" width="24" height="24" align="absmiddle" alt="">&ensp;{safe(owner)}</h4>')
-    repos = sorted(owners[owner], key=lambda repo: repo_meta[f"{owner}/{repo}"]["stargazers_count"], reverse=True)
+    repos = sorted(owners[owner], key=lambda repo: (
+        any(pr.get("pull_request", {}).get("merged_at") for pr in owners[owner][repo]),
+        repo_meta[f"{owner}/{repo}"]["stargazers_count"],
+    ), reverse=True)
     for repo in repos:
         meta = repo_meta[f"{owner}/{repo}"]
         entries = sorted(owners[owner][repo], key=lambda pr: pr["created_at"], reverse=True)
@@ -78,8 +82,8 @@ for owner in ranked_owners:
         lines.append(f'<p><strong><a href="{repo_url}">{safe(repo)}</a></strong> · {stars(meta["stargazers_count"])} stars</p>')
         lines.append(f'<p><em>{short_description(meta.get("description"))}</em></p>')
         status_lines = []
-        for label, group in (("Open", [pr for pr in entries if pr["state"] == "open"]),
-                             ("Merged", [pr for pr in entries if pr["state"] != "open"])):
+        for label, group in (("Merged", [pr for pr in entries if pr["state"] != "open"]),
+                             ("Open", [pr for pr in entries if pr["state"] == "open"])):
             if group:
                 links = " &nbsp;·&nbsp; ".join(f'<a href="{safe(pr["html_url"])}">#{pr["number"]}</a>' for pr in group)
                 status_lines.append(f'<strong>{label} PRs</strong> &nbsp; {links}')
