@@ -66,7 +66,7 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/microsoft.png?size=48" width="24" height="24" alt=""><br><strong>microsoft</strong></td>
 <td><strong><a href="https://github.com/microsoft/vscode">vscode</a></strong><br><em>Visual Studio Code</em></td>
-<td>194.8k stars</td><td><a href="https://github.com/microsoft/vscode/pull/353382">#353382</a> &nbsp;·&nbsp; <a href="https://github.com/microsoft/vscode/pull/353381">#353381</a> &nbsp;·&nbsp; <a href="https://github.com/microsoft/vscode/pull/353380">#353380</a></td></tr>
+<td>194.9k stars</td><td><a href="https://github.com/microsoft/vscode/pull/353382">#353382</a> &nbsp;·&nbsp; <a href="https://github.com/microsoft/vscode/pull/353381">#353381</a> &nbsp;·&nbsp; <a href="https://github.com/microsoft/vscode/pull/353380">#353380</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/ollama.png?size=48" width="24" height="24" alt=""><br><strong>ollama</strong></td>
 <td><strong><a href="https://github.com/ollama/ollama">ollama</a></strong><br><em>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</em></td>
@@ -74,7 +74,7 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/pytorch.png?size=48" width="24" height="24" alt=""><br><strong>pytorch</strong></td>
 <td><strong><a href="https://github.com/pytorch/pytorch">pytorch</a></strong><br><em>Tensors and Dynamic neural networks in Python with strong GPU acceleration</em></td>
-<td>106.5k stars</td><td><a href="https://github.com/pytorch/pytorch/pull/211207">#211207</a></td></tr>
+<td>106.6k stars</td><td><a href="https://github.com/pytorch/pytorch/pull/211207">#211207</a></td></tr>
 <tr>
 <td rowspan="2"><img src="https://github.com/sveltejs.png?size=48" width="24" height="24" alt=""><br><strong>sveltejs</strong></td>
 <td><strong><a href="https://github.com/sveltejs/svelte">svelte</a></strong><br><em>web development for the rest of us</em></td>
@@ -85,7 +85,11 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/bytedance.png?size=48" width="24" height="24" alt=""><br><strong>bytedance</strong></td>
 <td><strong><a href="https://github.com/bytedance/deer-flow">deer-flow</a></strong><br><em>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memor…</em></td>
-<td>87.3k stars</td><td><a href="https://github.com/bytedance/deer-flow/pull/9979">#9979</a></td></tr>
+<td>87.4k stars</td><td><a href="https://github.com/bytedance/deer-flow/pull/9979">#9979</a></td></tr>
+<tr>
+<td rowspan="1"><img src="https://github.com/grafana.png?size=48" width="24" height="24" alt=""><br><strong>grafana</strong></td>
+<td><strong><a href="https://github.com/grafana/grafana">grafana</a></strong><br><em>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multi…</em></td>
+<td>78.6k stars</td><td><a href="https://github.com/grafana/grafana/pull/141287">#141287</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/tensorflow.png?size=48" width="24" height="24" alt=""><br><strong>tensorflow</strong></td>
 <td><strong><a href="https://github.com/tensorflow/models">models</a></strong><br><em>Models and examples built with TensorFlow</em></td>
