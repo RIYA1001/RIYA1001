@@ -60,43 +60,43 @@ for owner, repos in owners.items():
     for repo in repos:
         repo_meta[f"{owner}/{repo}"] = github(f"/repos/{owner}/{repo}")
 
-ranked_owners = sorted(owners, key=lambda owner: (
-    any(pr.get("pull_request", {}).get("merged_at") for entries in owners[owner].values() for pr in entries),
-    max(repo_meta[f"{owner}/{repo}"]["stargazers_count"] for repo in owners[owner]),
-    max(pr["created_at"] for entries in owners[owner].values() for pr in entries),
-), reverse=True)
-
-lines = []
-for owner in ranked_owners:
-    avatar = f"https://github.com/{quote(owner, safe='')}.png?size=48"
-    lines.append(f'<h4><img src="{avatar}" width="24" height="24" align="absmiddle" alt="">&ensp;{safe(owner)}</h4>')
-    repos = sorted(owners[owner], key=lambda repo: (
-        any(pr.get("pull_request", {}).get("merged_at") for pr in owners[owner][repo]),
-        repo_meta[f"{owner}/{repo}"]["stargazers_count"],
-    ), reverse=True)
-    for repo in repos:
-        meta = repo_meta[f"{owner}/{repo}"]
-        entries = sorted(owners[owner][repo], key=lambda pr: pr["created_at"], reverse=True)
-        repo_url = f"https://github.com/{quote(owner, safe='')}/{quote(repo, safe='')}"
-        lines.append("<blockquote>")
-        lines.append(f'<p><strong><a href="{repo_url}">{safe(repo)}</a></strong> · {stars(meta["stargazers_count"])} stars</p>')
-        lines.append(f'<p><em>{short_description(meta.get("description"))}</em></p>')
-        status_lines = []
-        for label, group in (("Merged", [pr for pr in entries if pr["state"] != "open"]),
-                             ("Open", [pr for pr in entries if pr["state"] == "open"])):
+def render_table(merged):
+    selected = {}
+    for owner, repos in owners.items():
+        selected_repos = {}
+        for repo, entries in repos.items():
+            group = [pr for pr in entries if bool(pr.get("pull_request", {}).get("merged_at")) == merged]
             if group:
-                links = " &nbsp;·&nbsp; ".join(f'<a href="{safe(pr["html_url"])}">#{pr["number"]}</a>' for pr in group)
-                status_lines.append(f'<strong>{label} PRs</strong> &nbsp; {links}')
-        lines.append("<p>" + "<br>".join(status_lines) + "</p>")
-        lines.append("</blockquote>")
-    if owner != ranked_owners[-1]:
-        lines.append("<hr>")
+                selected_repos[repo] = group
+        if selected_repos:
+            selected[owner] = selected_repos
+    ranked = sorted(selected, key=lambda owner: max(
+        repo_meta[f"{owner}/{repo}"]["stargazers_count"] for repo in selected[owner]
+    ), reverse=True)
+    label = "Merged PRs" if merged else "Open PRs"
+    lines = [f"<table><thead><tr><th>Organization</th><th>Repository</th><th>Stars</th><th>{label}</th></tr></thead><tbody>"]
+    for owner in ranked:
+        repos = sorted(selected[owner], key=lambda repo: repo_meta[f"{owner}/{repo}"]["stargazers_count"], reverse=True)
+        for index, repo in enumerate(repos):
+            meta = repo_meta[f"{owner}/{repo}"]
+            entries = sorted(selected[owner][repo], key=lambda pr: pr["created_at"], reverse=True)
+            repo_url = f"https://github.com/{quote(owner, safe='')}/{quote(repo, safe='')}"
+            avatar = f"https://github.com/{quote(owner, safe='')}.png?size=48"
+            links = " &nbsp;·&nbsp; ".join(f'<a href="{safe(pr["html_url"])}">#{pr["number"]}</a>' for pr in entries)
+            lines.append("<tr>")
+            if index == 0:
+                lines.append(f'<td rowspan="{len(repos)}"><img src="{avatar}" width="24" height="24" alt=""><br><strong>{safe(owner)}</strong></td>')
+            lines.append(f'<td><strong><a href="{repo_url}">{safe(repo)}</a></strong><br><em>{short_description(meta.get("description"))}</em></td>')
+            lines.append(f'<td>{stars(meta["stargazers_count"])} stars</td><td>{links}</td></tr>')
+    lines.append("</tbody></table>")
+    return "\n".join(lines)
 
-if not lines:
-    lines.append("No public external PRs yet.")
-block = "\n".join(lines)
+
+block = render_table(True) + '\n\n<details>\n<summary><strong>View open PRs</strong></summary>\n\n' + render_table(False) + '\n\n</details>'
 readme = Path("README.md")
 original = readme.read_text(encoding="utf-8")
+original = original.replace("<details>\n<summary>Browse external projects and pull requests</summary>\n\n", "", 1)
+original = original.replace(END + "\n\n</details>", END, 1)
 if original.count(START) != 1 or original.count(END) != 1:
     raise SystemExit("README markers missing or duplicated")
 begin = original.index(START) + len(START)
