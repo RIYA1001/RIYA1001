@@ -19,13 +19,17 @@
 <!-- external-prs:start -->
 <table><thead><tr><th>Organization</th><th>Repository</th><th>Stars</th><th>Merged PRs</th></tr></thead><tbody>
 <tr>
+<td rowspan="1"><img src="https://github.com/grafana.png?size=48" width="24" height="24" alt=""><br><strong>grafana</strong></td>
+<td><strong><a href="https://github.com/grafana/grafana">grafana</a></strong><br><em>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multi…</em></td>
+<td>78.6k stars</td><td><a href="https://github.com/grafana/grafana/pull/141287">#141287</a></td></tr>
+<tr>
 <td rowspan="1"><img src="https://github.com/alibaba.png?size=48" width="24" height="24" alt=""><br><strong>alibaba</strong></td>
 <td><strong><a href="https://github.com/alibaba/open-code-review">open-code-review</a></strong><br><em>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipeli…</em></td>
-<td>62.3k stars</td><td><a href="https://github.com/alibaba/open-code-review/pull/2430">#2430</a></td></tr>
+<td>62.4k stars</td><td><a href="https://github.com/alibaba/open-code-review/pull/2430">#2430</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/github.png?size=48" width="24" height="24" alt=""><br><strong>github</strong></td>
 <td><strong><a href="https://github.com/github/awesome-copilot">awesome-copilot</a></strong><br><em>Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.</em></td>
-<td>42.5k stars</td><td><a href="https://github.com/github/awesome-copilot/pull/7416">#7416</a> &nbsp;·&nbsp; <a href="https://github.com/github/awesome-copilot/pull/7401">#7401</a></td></tr>
+<td>42.6k stars</td><td><a href="https://github.com/github/awesome-copilot/pull/7416">#7416</a> &nbsp;·&nbsp; <a href="https://github.com/github/awesome-copilot/pull/7401">#7401</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/actualbudget.png?size=48" width="24" height="24" alt=""><br><strong>actualbudget</strong></td>
 <td><strong><a href="https://github.com/actualbudget/actual">actual</a></strong><br><em>A local-first personal finance app</em></td>
@@ -33,7 +37,7 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/google.png?size=48" width="24" height="24" alt=""><br><strong>google</strong></td>
 <td><strong><a href="https://github.com/google/adk-go">adk-go</a></strong><br><em>An open-source, code-first Go toolkit for building, evaluating, and deploying sophisticated AI agents with flexibilit…</em></td>
-<td>9.1k stars</td><td><a href="https://github.com/google/adk-go/pull/3085">#3085</a></td></tr>
+<td>9.2k stars</td><td><a href="https://github.com/google/adk-go/pull/3085">#3085</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/sveltejs.png?size=48" width="24" height="24" alt=""><br><strong>sveltejs</strong></td>
 <td><strong><a href="https://github.com/sveltejs/language-tools">language-tools</a></strong><br><em>The Svelte Language Server, and official extensions which use it</em></td>
@@ -70,7 +74,7 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/ollama.png?size=48" width="24" height="24" alt=""><br><strong>ollama</strong></td>
 <td><strong><a href="https://github.com/ollama/ollama">ollama</a></strong><br><em>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</em></td>
-<td>191.8k stars</td><td><a href="https://github.com/ollama/ollama/pull/20935">#20935</a></td></tr>
+<td>191.9k stars</td><td><a href="https://github.com/ollama/ollama/pull/20935">#20935</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/pytorch.png?size=48" width="24" height="24" alt=""><br><strong>pytorch</strong></td>
 <td><strong><a href="https://github.com/pytorch/pytorch">pytorch</a></strong><br><em>Tensors and Dynamic neural networks in Python with strong GPU acceleration</em></td>
@@ -78,18 +82,14 @@
 <tr>
 <td rowspan="2"><img src="https://github.com/sveltejs.png?size=48" width="24" height="24" alt=""><br><strong>sveltejs</strong></td>
 <td><strong><a href="https://github.com/sveltejs/svelte">svelte</a></strong><br><em>web development for the rest of us</em></td>
-<td>90.5k stars</td><td><a href="https://github.com/sveltejs/svelte/pull/19600">#19600</a></td></tr>
+<td>90.6k stars</td><td><a href="https://github.com/sveltejs/svelte/pull/19600">#19600</a></td></tr>
 <tr>
 <td><strong><a href="https://github.com/sveltejs/language-tools">language-tools</a></strong><br><em>The Svelte Language Server, and official extensions which use it</em></td>
 <td>1.5k stars</td><td><a href="https://github.com/sveltejs/language-tools/pull/3264">#3264</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/bytedance.png?size=48" width="24" height="24" alt=""><br><strong>bytedance</strong></td>
 <td><strong><a href="https://github.com/bytedance/deer-flow">deer-flow</a></strong><br><em>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memor…</em></td>
-<td>87.4k stars</td><td><a href="https://github.com/bytedance/deer-flow/pull/9979">#9979</a></td></tr>
-<tr>
-<td rowspan="1"><img src="https://github.com/grafana.png?size=48" width="24" height="24" alt=""><br><strong>grafana</strong></td>
-<td><strong><a href="https://github.com/grafana/grafana">grafana</a></strong><br><em>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multi…</em></td>
-<td>78.6k stars</td><td><a href="https://github.com/grafana/grafana/pull/141287">#141287</a></td></tr>
+<td>87.7k stars</td><td><a href="https://github.com/bytedance/deer-flow/pull/9979">#9979</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/tensorflow.png?size=48" width="24" height="24" alt=""><br><strong>tensorflow</strong></td>
 <td><strong><a href="https://github.com/tensorflow/models">models</a></strong><br><em>Models and examples built with TensorFlow</em></td>
@@ -97,7 +97,7 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/NVIDIA.png?size=48" width="24" height="24" alt=""><br><strong>NVIDIA</strong></td>
 <td><strong><a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a></strong><br><em>Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, d…</em></td>
-<td>31.1k stars</td><td><a href="https://github.com/NVIDIA/SkillSpector/pull/1531">#1531</a></td></tr>
+<td>31.2k stars</td><td><a href="https://github.com/NVIDIA/SkillSpector/pull/1531">#1531</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/Kilo-Org.png?size=48" width="24" height="24" alt=""><br><strong>Kilo-Org</strong></td>
 <td><strong><a href="https://github.com/Kilo-Org/kilocode">kilocode</a></strong><br><em>Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open sourc…</em></td>
