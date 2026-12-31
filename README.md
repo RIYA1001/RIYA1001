@@ -21,7 +21,7 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/grafana.png?size=48" width="24" height="24" alt=""><br><strong>grafana</strong></td>
 <td><strong><a href="https://github.com/grafana/grafana">grafana</a></strong><br><em>The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multi…</em></td>
-<td>78.6k stars</td><td><a href="https://github.com/grafana/grafana/pull/141287">#141287</a></td></tr>
+<td>78.7k stars</td><td><a href="https://github.com/grafana/grafana/pull/141287">#141287</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/alibaba.png?size=48" width="24" height="24" alt=""><br><strong>alibaba</strong></td>
 <td><strong><a href="https://github.com/alibaba/open-code-review">open-code-review</a></strong><br><em>Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipeli…</em></td>
@@ -66,7 +66,7 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/react.png?size=48" width="24" height="24" alt=""><br><strong>react</strong></td>
 <td><strong><a href="https://github.com/react/react">react</a></strong><br><em>The library for web and native user interfaces.</em></td>
-<td>251.7k stars</td><td><a href="https://github.com/react/react/pull/38985">#38985</a></td></tr>
+<td>251.8k stars</td><td><a href="https://github.com/react/react/pull/38985">#38985</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/microsoft.png?size=48" width="24" height="24" alt=""><br><strong>microsoft</strong></td>
 <td><strong><a href="https://github.com/microsoft/vscode">vscode</a></strong><br><em>Visual Studio Code</em></td>
@@ -74,7 +74,7 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/ollama.png?size=48" width="24" height="24" alt=""><br><strong>ollama</strong></td>
 <td><strong><a href="https://github.com/ollama/ollama">ollama</a></strong><br><em>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</em></td>
-<td>191.9k stars</td><td><a href="https://github.com/ollama/ollama/pull/20935">#20935</a></td></tr>
+<td>192.0k stars</td><td><a href="https://github.com/ollama/ollama/pull/20935">#20935</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/pytorch.png?size=48" width="24" height="24" alt=""><br><strong>pytorch</strong></td>
 <td><strong><a href="https://github.com/pytorch/pytorch">pytorch</a></strong><br><em>Tensors and Dynamic neural networks in Python with strong GPU acceleration</em></td>
@@ -89,7 +89,7 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/bytedance.png?size=48" width="24" height="24" alt=""><br><strong>bytedance</strong></td>
 <td><strong><a href="https://github.com/bytedance/deer-flow">deer-flow</a></strong><br><em>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memor…</em></td>
-<td>87.7k stars</td><td><a href="https://github.com/bytedance/deer-flow/pull/9979">#9979</a></td></tr>
+<td>88.1k stars</td><td><a href="https://github.com/bytedance/deer-flow/pull/9979">#9979</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/tensorflow.png?size=48" width="24" height="24" alt=""><br><strong>tensorflow</strong></td>
 <td><strong><a href="https://github.com/tensorflow/models">models</a></strong><br><em>Models and examples built with TensorFlow</em></td>
@@ -97,11 +97,11 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/NVIDIA.png?size=48" width="24" height="24" alt=""><br><strong>NVIDIA</strong></td>
 <td><strong><a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a></strong><br><em>Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, d…</em></td>
-<td>31.2k stars</td><td><a href="https://github.com/NVIDIA/SkillSpector/pull/1531">#1531</a></td></tr>
+<td>31.3k stars</td><td><a href="https://github.com/NVIDIA/SkillSpector/pull/1531">#1531</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/Kilo-Org.png?size=48" width="24" height="24" alt=""><br><strong>Kilo-Org</strong></td>
 <td><strong><a href="https://github.com/Kilo-Org/kilocode">kilocode</a></strong><br><em>Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open sourc…</em></td>
-<td>28.4k stars</td><td><a href="https://github.com/Kilo-Org/kilocode/pull/17345">#17345</a></td></tr>
+<td>28.5k stars</td><td><a href="https://github.com/Kilo-Org/kilocode/pull/17345">#17345</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/meta.png?size=48" width="24" height="24" alt=""><br><strong>meta</strong></td>
 <td><strong><a href="https://github.com/meta/lexical">lexical</a></strong><br><em>Lexical is an extensible text editor framework that provides excellent reliability, accessibility and performance.</em></td>
