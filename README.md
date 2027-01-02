@@ -74,7 +74,7 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/ollama.png?size=48" width="24" height="24" alt=""><br><strong>ollama</strong></td>
 <td><strong><a href="https://github.com/ollama/ollama">ollama</a></strong><br><em>Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</em></td>
-<td>192.1k stars</td><td><a href="https://github.com/ollama/ollama/pull/20935">#20935</a></td></tr>
+<td>192.2k stars</td><td><a href="https://github.com/ollama/ollama/pull/20935">#20935</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/pytorch.png?size=48" width="24" height="24" alt=""><br><strong>pytorch</strong></td>
 <td><strong><a href="https://github.com/pytorch/pytorch">pytorch</a></strong><br><em>Tensors and Dynamic neural networks in Python with strong GPU acceleration</em></td>
@@ -89,7 +89,7 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/bytedance.png?size=48" width="24" height="24" alt=""><br><strong>bytedance</strong></td>
 <td><strong><a href="https://github.com/bytedance/deer-flow">deer-flow</a></strong><br><em>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memor…</em></td>
-<td>88.5k stars</td><td><a href="https://github.com/bytedance/deer-flow/pull/9979">#9979</a></td></tr>
+<td>88.7k stars</td><td><a href="https://github.com/bytedance/deer-flow/pull/9979">#9979</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/tensorflow.png?size=48" width="24" height="24" alt=""><br><strong>tensorflow</strong></td>
 <td><strong><a href="https://github.com/tensorflow/models">models</a></strong><br><em>Models and examples built with TensorFlow</em></td>
@@ -97,7 +97,7 @@
 <tr>
 <td rowspan="1"><img src="https://github.com/NVIDIA.png?size=48" width="24" height="24" alt=""><br><strong>NVIDIA</strong></td>
 <td><strong><a href="https://github.com/NVIDIA/SkillSpector">SkillSpector</a></strong><br><em>Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, d…</em></td>
-<td>31.5k stars</td><td><a href="https://github.com/NVIDIA/SkillSpector/pull/1531">#1531</a></td></tr>
+<td>31.6k stars</td><td><a href="https://github.com/NVIDIA/SkillSpector/pull/1531">#1531</a></td></tr>
 <tr>
 <td rowspan="1"><img src="https://github.com/Kilo-Org.png?size=48" width="24" height="24" alt=""><br><strong>Kilo-Org</strong></td>
 <td><strong><a href="https://github.com/Kilo-Org/kilocode">kilocode</a></strong><br><em>Kilo is the all-in-one agentic engineering platform. Build, ship, and iterate faster with the most popular open sourc…</em></td>
